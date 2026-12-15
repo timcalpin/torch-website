@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works — Torch</title>
+<meta name="claude:search" content="Torch How It Works page in a sleek dark SaaS style: five numbered steps with app screenshots (intake, check-ins, Recovery Spectrum, community and livestream, meeting finder and calendar), a Torch Console section with the admin dashboard, and a beta timeline.">
+<meta name="description" content="How Torch works: voice intake with Thea, morning and evening check-ins, the 27-metric Recovery Spectrum, community and live content, resources, and the Torch Console for providers.">
+<meta property="og:title" content="How it works — Torch">
+<meta property="og:description" content="An evolution in recovery services. The Torch app and console redefine how mental and behavioral health is tracked.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28'%3E%3Cpath fill='%23f6782a' d='M12 1c1 5 8 8.5 8 16a8 8 0 0 1-16 0c0-4 2.5-6 4-9 .5 2 1.5 3 2.5 3.5C11 8 11.5 4.5 12 1z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Torch home"><svg viewBox="0 0 24 28" aria-hidden="true"><defs><linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8591a"/><stop offset="1" stop-color="#ffb37a"/></linearGradient></defs><path fill="url(#fl)" d="M12 1c1 5 8 8.5 8 16a8 8 0 0 1-16 0c0-4 2.5-6 4-9 .5 2 1.5 3 2.5 3.5C11 8 11.5 4.5 12 1z"/></svg>torch</a>
+  <nav class="nav"><a href="index.html">Product</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="contact.html">Contact</a><a class="btn btn-flame" href="contact.html?topic=org">Request a demo</a></nav>
+</div></header>
+<style>
+.ph{padding:96px 0 56px;overflow:hidden;background:radial-gradient(50% 60% at 50% 0%,rgba(246,120,42,.16),transparent 70%)}
+.ph::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(60% 70% at 50% 0%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(60% 70% at 50% 0%,#000 10%,transparent 70%);pointer-events:none}
+.ph .wrap{position:relative}
+.ph h1{font-size:clamp(40px,6vw,72px);max-width:15ch;margin-inline:auto}
+.toc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.toc a{font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:0 14px;min-height:36px;display:inline-flex;align-items:center}
+.toc a:hover{color:var(--ink);border-color:rgba(255,255,255,.3)}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;padding:96px 0;border-top:1px solid var(--line)}
+.step:nth-of-type(even) .txt{order:2}
+.step .num{font:500 12px/1 var(--mono);letter-spacing:.08em;color:var(--flame);margin-bottom:20px;display:flex;align-items:center;gap:12px}
+.step .num::after{content:"";height:1px;width:48px;background:var(--line2)}
+.step ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.step li{display:grid;grid-template-columns:18px 1fr;gap:10px;font-size:15px;color:#d4d4d4}
+.step li::before{content:"";width:6px;height:6px;margin:8px 0 0 4px;border-radius:2px;background:var(--flame)}
+.vis{display:flex;justify-content:center;align-items:center;gap:20px;position:relative}
+.vis::before{content:"";position:absolute;inset:10% 15%;background:radial-gradient(closest-side,rgba(246,120,42,.16),transparent);z-index:-1}
+.vis .phone{width:min(260px,46%)}
+.vis .shot{width:min(270px,48%)}
+.vis .lo{transform:translateY(36px)}
+@media(max-width:900px){.step{grid-template-columns:1fr;gap:48px;padding:72px 0}.step:nth-of-type(even) .txt{order:0}}
+</style>
+<section class="ph center"><div class="wrap">
+  <span class="label">How it works</span>
+  <h1>From one conversation to a clear signal.</h1>
+  <p class="lead">A few minutes a day in the Torch app becomes the Recovery Spectrum for the individual — and population-level insight in the Torch Console for the programs supporting them.</p>
+  <div class="toc"><a href="#intake">Intake</a><a href="#checkins">Check-ins</a><a href="#spectrum">Recovery Spectrum</a><a href="#community">Community &amp; live</a><a href="#resources">Resources</a><a href="#console">Console</a></div>
+</div></section>
+
+<div class="wrap">
+
+<div class="step" id="intake">
+  <div class="txt">
+    <div class="num">01</div>
+    <h2>Start with a voice intake.</h2>
+    <p class="lead">Thea, Torch's AI counselor, walks each new user through a conversational intake modeled on the assessments done at a treatment center.</p>
+    <ul><li>Covers biopsychosocial history and standard depression and anxiety screens</li><li>Builds a baseline recovery profile and treatment plan</li><li>Thea learns how the person speaks — and the person gets comfortable with Thea</li></ul>
+  </div>
+  <div class="vis">
+    <div class="phone"><img src="assets/checkin.webp" alt="Torch intake: flame labelled Torch is Listening above a social connection rating" width="474" height="1036" loading="lazy"></div>
+    <div class="phone lo"><img src="assets/profile.webp" alt="Recovery profile with intake results and treatment plan" width="286" height="610" loading="lazy"></div>
+  </div>
+</div>
+
+<div class="step" id="checkins">
+  <div class="txt">
+    <div class="num">02</div>
+    <h2>Check in morning and evening.</h2>
+    <p class="lead">Two short voice check-ins a day work like a spoken journal. Torch converts language into structured metrics, and a wearable fills in the body.</p>
+    <ul><li>Mornings capture how someone feels: mood, anxiety, cravings, motivation</li><li>Evenings capture what they did: meetings, meds, recovery activities</li><li>Apple Health and Fitbit add sleep, heart rate and activity automatically</li></ul>
+  </div>
+  <div class="vis"><img class="shot" src="assets/dashboard-81.webp" alt="Torch dashboard with AM and PM check-in buttons and body, mind and spirit metrics" width="427" height="895" loading="lazy"></div>
+</div>
+
+<div class="step" id="spectrum">
+  <div class="txt">
+    <div class="num">03</div>
+    <h2>See the Recovery Spectrum.</h2>
+    <p class="lead">27 metrics across body, mind and spirit roll up into one score from 1 to 100. Higher means further from relapse.</p>
+    <ul><li>Weighted by what matters most, and adjusted for early recovery</li><li>A seven-day rolling view: one hard night doesn't define anyone, but a real slide shows</li><li>Drill into any metric to see the trend behind the number</li></ul>
+  </div>
+  <div class="vis">
+    <img class="shot" src="assets/dashboard-47.webp" alt="Recovery Spectrum gauge at 47 days sober" width="281" height="587" loading="lazy">
+    <div class="phone lo"><img src="assets/spirit-metrics.webp" alt="Spirit metrics drill-down: meetings, activities, honesty, peer connection, service work" width="272" height="604" loading="lazy"></div>
+  </div>
+</div>
+
+<div class="step" id="community">
+  <div class="txt">
+    <div class="num">04</div>
+    <h2>Stay connected, live.</h2>
+    <p class="lead">Peer groups, help requests and live content keep people engaged every day — and engagement feeds back into what Torch learns works.</p>
+    <ul><li>Live stories from peers and daily readings with recovery coaches</li><li>Groups by recovery path, with one-tap peer help requests</li><li>Real-time reactions and comments from the community</li></ul>
+  </div>
+  <div class="vis">
+    <img class="shot" src="assets/live-story.webp" alt="Live story from a Torch community member at day 31" width="328" height="701" loading="lazy">
+    <div class="phone lo"><img src="assets/chat.webp" alt="Men's recovery group chat with a peer help request" width="380" height="896" loading="lazy"></div>
+  </div>
+</div>
+
+<div class="step" id="resources">
+  <div class="txt">
+    <div class="num">05</div>
+    <h2>Get pointed toward what helps.</h2>
+    <p class="lead">Torch works as a virtual recovery coach, surfacing resources and real-world support that fit where someone is right now.</p>
+    <ul><li>Meeting Finder for AA, NA, Dharma and SMART, nearby and tonight</li><li>A calendar for meetings, therapy and daily practice</li><li>Curated readings, meditations and county services</li></ul>
+  </div>
+  <div class="vis">
+    <img class="shot" src="assets/meeting-finder.webp" alt="Meeting Finder with a map and nearby meetings tonight" width="426" height="951" loading="lazy">
+    <div class="phone lo"><img src="assets/calendar.webp" alt="Torch calendar with group, therapy and meditation" width="294" height="684" loading="lazy"></div>
+  </div>
+</div>
+
+</div>
+
+<style>
+.con{background:var(--bg2);border-top:1px solid var(--line);overflow:hidden}
+.con .shot{margin:64px auto 0;width:100%;max-width:1060px}
+.con .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:64px;border-top:1px solid var(--line)}
+.con .grid div{padding:28px 28px 0 0}
+.con .grid div+div{padding-left:28px;border-left:1px solid var(--line)}
+.con .grid p{font-size:15px;margin:0}
+@media(max-width:820px){.con .grid{grid-template-columns:1fr}.con .grid div+div{padding-left:0;border-left:0}}
+</style>
+<section class="con" id="console"><div class="wrap">
+  <div class="center">
+    <span class="label">Torch Console</span>
+    <h2>Built for the time between sessions.</h2>
+    <p class="lead">Treatment centers and sober living programs give clients and alumni Torch, then see their whole population in one place. Every check-in feeds a de-identified data ecosystem that shows what's working.</p>
+  </div>
+  <img class="shot" src="assets/console.webp" alt="Torch Console aggregate data: 214 users, population sobriety trend, risk tier distribution, MAT cohort and check-in adherence tables" width="894" height="539" loading="lazy">
+  <div class="grid">
+    <div><h3>Relapse signals</h3><p>Real-time alerts when a client's score declines, so staff can step in early.</p></div>
+    <div><h3>Aggregate data</h3><p>Compare cohorts by MAT status, sobriety stage, risk tier and check-in adherence.</p></div>
+    <div><h3>Insights &amp; reporting</h3><p>Auto-generated, confidence-rated findings in place of hand-scored surveys.</p></div>
+  </div>
+</div></section>
+
+<style>
+.val .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.tl{border-top:1px solid var(--line)}
+.tl div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);font-size:15px}
+.tl b{font:500 13px/1.5 var(--mono);color:var(--flame);font-weight:500}
+.tl span{color:#d4d4d4}
+.tl .done b{color:var(--soft)}
+@media(max-width:900px){.val .wrap{grid-template-columns:1fr}}
+</style>
+<section class="val"><div class="wrap">
+  <div>
+    <span class="label">Beta &amp; validation</span>
+    <h2>Proving it works.</h2>
+    <p class="lead">Our 90-day beta runs January through April 2027 with more than 200 committed participants. Alongside it, we're benchmarking the Recovery Spectrum against the BARC-10 and ARC.</p>
+    <div class="acts"><a class="btn btn-primary" href="contact.html?topic=org">Request a demo <span class="arr">→</span></a><a class="btn btn-ghost" href="contact.html?topic=beta">Join the beta</a></div>
+  </div>
+  <div class="tl">
+    <div class="done"><b>SEP 2026</b><span>MVP complete: Thea intake, daily check-ins, Recovery Spectrum engine, provider console</span></div>
+    <div class="done"><b>OCT 2026</b><span>User testing; letters of intent from six PA treatment centers and sober living programs</span></div>
+    <div><b>JAN–APR 2027</b><span>90-day beta with clinical validation in parallel</span></div>
+    <div><b>MID 2027</b><span>Pennsylvania commercial launch</span></div>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="index.html" style="margin-bottom:16px"><svg viewBox="0 0 24 28" aria-hidden="true"><path fill="#f6782a" d="M12 1c1 5 8 8.5 8 16a8 8 0 0 1-16 0c0-4 2.5-6 4-9 .5 2 1.5 3 2.5 3.5C11 8 11.5 4.5 12 1z"/></svg>torch</a>
+    <p style="max-width:30ch">Lighting the path to recovery. Built in Bucks County, Pennsylvania.</p>
+  </div>
+  <div><h4>Product</h4><ul><li><a href="index.html">Overview</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="how-it-works.html#console">Torch Console</a></li><li><a href="contact.html?topic=beta">Beta</a></li></ul></div>
+  <div><h4>Contact</h4><ul><li><a href="mailto:tim@consciouscontentagency.com">tim@consciouscontentagency.com</a></li><li><a href="tel:+15706771434">(570) 677-1434</a></li><li>Doylestown, PA</li></ul></div>
+  <div class="crisis"><h4>Need help now</h4><p><strong>Call or text 988</strong> for the Suicide &amp; Crisis Lifeline. SAMHSA's helpline: 1-800-662-4357. In an emergency, call 911.</p></div>
+  <div class="legal"><span>© 2026 Torch Recovery LLC</span><span>Torch is a recovery support tool, not a substitute for medical care, treatment or emergency services.</span></div>
+</div></footer>
+
+</body>
+</html>

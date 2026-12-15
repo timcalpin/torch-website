@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Torch</title>
+<meta name="claude:search" content="Torch Contact page in a sleek dark SaaS style: contact details beside a form with name, email, organization, phone, role, message and beta checkbox.">
+<meta name="description" content="Request a Torch demo for your treatment center or sober living program, join the 2027 beta, or get in touch.">
+<meta property="og:title" content="Contact — Torch">
+<meta property="og:description" content="An evolution in recovery services. The Torch app and console redefine how mental and behavioral health is tracked.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28'%3E%3Cpath fill='%23f6782a' d='M12 1c1 5 8 8.5 8 16a8 8 0 0 1-16 0c0-4 2.5-6 4-9 .5 2 1.5 3 2.5 3.5C11 8 11.5 4.5 12 1z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Torch home"><svg viewBox="0 0 24 28" aria-hidden="true"><defs><linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8591a"/><stop offset="1" stop-color="#ffb37a"/></linearGradient></defs><path fill="url(#fl)" d="M12 1c1 5 8 8.5 8 16a8 8 0 0 1-16 0c0-4 2.5-6 4-9 .5 2 1.5 3 2.5 3.5C11 8 11.5 4.5 12 1z"/></svg>torch</a>
+  <nav class="nav"><a href="index.html">Product</a><a href="how-it-works.html">How it works</a><a href="contact.html" aria-current="page">Contact</a><a class="btn btn-flame" href="contact.html?topic=org">Request a demo</a></nav>
+</div></header>
+<style>
+.ct{padding:96px 0 120px;overflow:hidden;background:radial-gradient(50% 60% at 80% 0%,rgba(246,120,42,.14),transparent 70%)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:start}
+.ct h1{font-size:clamp(40px,5.6vw,68px)}
+.info{margin-top:40px;border-top:1px solid var(--line)}
+.info div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info b{font:500 12px/1.8 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.info a{text-decoration:none}.info a:hover{color:var(--flame)}
+.note{margin-top:28px;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.note strong{color:var(--ink)}
+form.card{padding:36px;display:grid;gap:20px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:8px;font-size:13px;font-weight:500;color:#d4d4d4}
+input,select,textarea{width:100%;font:16px/1.4 var(--sans);color:var(--ink);background:rgba(0,0,0,.4);border:1px solid var(--line2);border-radius:10px;padding:12px 14px;min-height:46px;transition:border-color .15s,box-shadow .15s}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#888 50%),linear-gradient(135deg,#888 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
+textarea{min-height:150px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--flame);outline:none;box-shadow:0 0 0 3px rgba(246,120,42,.18)}
+.opt{color:var(--dim);font-weight:400}
+.cb{display:flex;align-items:flex-start;gap:12px;font-weight:400;color:var(--soft);font-size:15px}
+.cb input{width:20px;height:20px;min-height:0;margin:1px 0 0;accent-color:var(--flame);flex:none;padding:0}
+.hp{position:absolute;left:-9999px}
+#status{font-size:15px;margin:0}
+#status.ok{color:var(--ok)}#status.err{color:#ff8a8a}
+@media(max-width:900px){.ct .wrap{grid-template-columns:1fr;gap:48px}.row{grid-template-columns:1fr}}
+</style>
+<section class="ct"><div class="wrap">
+  <div>
+    <span class="label">Contact</span>
+    <h1>Let's talk.</h1>
+    <p class="lead">Run a treatment center or sober living program? Want a demo, a spot in the 2027 beta, or to learn more about Torch? Send a note and we'll get back to you.</p>
+    <div class="info">
+      <div><b>Email</b><a href="mailto:tim@consciouscontentagency.com">tim@consciouscontentagency.com</a></div>
+      <div><b>Phone</b><a href="tel:+15706771434">(570) 677-1434</a></div>
+      <div><b>Based in</b><span>Doylestown, Bucks County, PA</span></div>
+    </div>
+    <p class="note"><strong>Need help right now?</strong> This form isn't monitored around the clock. Call or text 988, or call 911 in an emergency.</p>
+  </div>
+
+  <form class="card" id="cf" action="https://formsubmit.co/tim@consciouscontentagency.com" method="POST" novalidate>
+    <input type="hidden" name="_subject" value="New message from the Torch website">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row">
+      <label>Name<input id="f-name" name="name" required autocomplete="name"></label>
+      <label>Work email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+    </div>
+    <div class="row">
+      <label><span>Organization <span class="opt">(optional)</span></span><input id="f-org" name="organization" autocomplete="organization"></label>
+      <label><span>Phone <span class="opt">(optional)</span></span><input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+    </div>
+    <label>I'm reaching out as
+      <select id="f-topic" name="reaching_out_as">
+        <option>A treatment center or sober living program</option>
+        <option>Someone in recovery</option>
+        <option>A family member or friend</option>
+        <option>An insurer or payer</option>
+        <option>A government or public health agency</option>
+        <option>An investor</option>
+        <option>Press or media</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label>Message<textarea id="f-msg" name="message" required></textarea></label>
+    <label class="cb"><input id="f-beta" type="checkbox" name="beta_interest" value="Yes">I'm interested in the Torch beta (January–April 2027)</label>
+    <div><button class="btn btn-flame" type="submit" id="f-send">Send message <span class="arr">→</span></button></div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<script>
+{
+  const f=document.getElementById('cf'),st=document.getElementById('status'),btn=document.getElementById('f-send');
+  const topic=new URLSearchParams(location.search).get('topic');
+  if(topic==='beta'){document.getElementById('f-beta').checked=true;document.getElementById('f-topic').selectedIndex=1}
+  const say=(t,c)=>{st.textContent=t;st.className=c||''};
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(!f.checkValidity()){say('Please add your name, a valid email and a message.','err');f.reportValidity();return}
+    btn.disabled=true;say('Sending…');
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/tim@consciouscontentagency.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok||j.success==='false'||j.success===false)throw new Error();
+      f.reset();say('Thanks — your message is on its way. We\'ll be in touch soon.','ok');
+    }catch(_){
+      say('Something went wrong sending your message. Please email tim@consciouscontentagency.com directly.','err');
+    }finally{btn.disabled=false}
+  });
+}
+</script>
+
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="index.html" style="margin-bottom:16px"><svg viewBox="0 0 24 28" aria-hidden="true"><path fill="#f6782a" d="M12 1c1 5 8 8.5 8 16a8 8 0 0 1-16 0c0-4 2.5-6 4-9 .5 2 1.5 3 2.5 3.5C11 8 11.5 4.5 12 1z"/></svg>torch</a>
+    <p style="max-width:30ch">Lighting the path to recovery. Built in Bucks County, Pennsylvania.</p>
+  </div>
+  <div><h4>Product</h4><ul><li><a href="index.html">Overview</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="how-it-works.html#console">Torch Console</a></li><li><a href="contact.html?topic=beta">Beta</a></li></ul></div>
+  <div><h4>Contact</h4><ul><li><a href="mailto:tim@consciouscontentagency.com">tim@consciouscontentagency.com</a></li><li><a href="tel:+15706771434">(570) 677-1434</a></li><li>Doylestown, PA</li></ul></div>
+  <div class="crisis"><h4>Need help now</h4><p><strong>Call or text 988</strong> for the Suicide &amp; Crisis Lifeline. SAMHSA's helpline: 1-800-662-4357. In an emergency, call 911.</p></div>
+  <div class="legal"><span>© 2026 Torch Recovery LLC</span><span>Torch is a recovery support tool, not a substitute for medical care, treatment or emergency services.</span></div>
+</div></footer>
+
+</body>
+</html>
